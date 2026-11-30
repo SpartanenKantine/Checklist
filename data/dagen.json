@@ -1,52 +1,7 @@
 {
- "bijgewerkt": "29-11-2026 13:48",
+ "bijgewerkt": "30-11-2026 15:43",
  "bron": "spartanen.nl + Sportlink (automatisch)",
  "dagen": {
-  "2026-11-29": {
-   "datum": "2026-11-29",
-   "dienstStart": "10:30",
-   "eersteWedstrijd": "11:30",
-   "laatsteEinde": "14:15",
-   "aantalVoetbal": 2,
-   "aantalHandbal": 0,
-   "kleedkamersCompleet": true,
-   "bijgewerkt": "29-11-2026 13:48",
-   "bron": "spartanen.nl + Sportlink (automatisch)",
-   "momenten": [
-    {
-     "id": "v1130-Spartanen2",
-     "klaar": "12:15",
-     "aanvang": "11:30",
-     "drank": "thee",
-     "sport": "voetbal",
-     "thuis": "Spartanen 2",
-     "uit": "Alcmaria Victrix 2",
-     "veld": "veld A",
-     "bekers": {
-      "thuis": 16,
-      "uit": 16
-     },
-     "kkThuis": "7",
-     "kkUit": "2"
-    },
-    {
-     "id": "v1230-Spartanen5",
-     "klaar": "13:15",
-     "aanvang": "12:30",
-     "drank": "thee",
-     "sport": "voetbal",
-     "thuis": "Spartanen 5",
-     "uit": "VVW 5",
-     "veld": "veld B",
-     "bekers": {
-      "thuis": 16,
-      "uit": 16
-     },
-     "kkThuis": "8",
-     "kkUit": "5"
-    }
-   ]
-  },
   "2026-12-02": {
    "datum": "2026-12-02",
    "dienstStart": "17:30",
@@ -55,7 +10,7 @@
    "aantalVoetbal": 1,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "29-11-2026 13:48",
+   "bijgewerkt": "30-11-2026 15:43",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -84,7 +39,7 @@
    "aantalVoetbal": 11,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "29-11-2026 13:48",
+   "bijgewerkt": "30-11-2026 15:43",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -257,7 +212,7 @@
    "aantalVoetbal": 1,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "29-11-2026 13:48",
+   "bijgewerkt": "30-11-2026 15:43",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -286,7 +241,7 @@
    "aantalVoetbal": 5,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "29-11-2026 13:48",
+   "bijgewerkt": "30-11-2026 15:43",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -379,7 +334,7 @@
    "aantalVoetbal": 2,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "29-11-2026 13:48",
+   "bijgewerkt": "30-11-2026 15:43",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -418,15 +373,31 @@
   },
   "2026-12-19": {
    "datum": "2026-12-19",
-   "dienstStart": "11:45",
-   "eersteWedstrijd": "12:45",
-   "laatsteEinde": "14:10",
-   "aantalVoetbal": 1,
+   "dienstStart": "08:00",
+   "eersteWedstrijd": "09:00",
+   "laatsteEinde": "15:40",
+   "aantalVoetbal": 3,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "29-11-2026 13:48",
+   "bijgewerkt": "30-11-2026 15:43",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
+    {
+     "id": "v0900-SpartanenO131",
+     "klaar": "09:30",
+     "aanvang": "09:00",
+     "drank": "limonade",
+     "sport": "voetbal",
+     "thuis": "Spartanen O13-1",
+     "uit": "Zouaven (de) O13-2",
+     "veld": "veld A",
+     "bekers": {
+      "thuis": 16,
+      "uit": 16
+     },
+     "kkThuis": "1",
+     "kkUit": "3"
+    },
     {
      "id": "v1245-SpartanenO153",
      "klaar": "13:20",
@@ -435,6 +406,51 @@
      "sport": "voetbal",
      "thuis": "Spartanen O15-3",
      "uit": "Spirit 30 (SC) O15-2",
+     "veld": "veld A",
+     "bekers": {
+      "thuis": 16,
+      "uit": 16
+     },
+     "kkThuis": "1",
+     "kkUit": "3"
+    },
+    {
+     "id": "v1415-SpartanenMO151",
+     "klaar": "14:50",
+     "aanvang": "14:15",
+     "drank": "limonade",
+     "sport": "voetbal",
+     "thuis": "Spartanen MO15-1",
+     "uit": "Flevo MO15-1 (9-tal)",
+     "veld": "veld A",
+     "bekers": {
+      "thuis": 16,
+      "uit": 16
+     },
+     "kkThuis": "14",
+     "kkUit": "13"
+    }
+   ]
+  },
+  "2027-01-16": {
+   "datum": "2027-01-16",
+   "dienstStart": "11:15",
+   "eersteWedstrijd": "12:15",
+   "laatsteEinde": "13:50",
+   "aantalVoetbal": 1,
+   "aantalHandbal": 0,
+   "kleedkamersCompleet": true,
+   "bijgewerkt": "30-11-2026 15:43",
+   "bron": "spartanen.nl + Sportlink (automatisch)",
+   "momenten": [
+    {
+     "id": "v1215-SpartanenO172",
+     "klaar": "12:55",
+     "aanvang": "12:15",
+     "drank": "limonade",
+     "sport": "voetbal",
+     "thuis": "Spartanen O17-2",
+     "uit": "Ouderkerk sv. O17-2",
      "veld": "veld A",
      "bekers": {
       "thuis": 16,
@@ -453,7 +469,7 @@
    "aantalVoetbal": 1,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "29-11-2026 13:48",
+   "bijgewerkt": "30-11-2026 15:43",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -482,7 +498,7 @@
    "aantalVoetbal": 2,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "29-11-2026 13:48",
+   "bijgewerkt": "30-11-2026 15:43",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -527,7 +543,7 @@
    "aantalVoetbal": 2,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "29-11-2026 13:48",
+   "bijgewerkt": "30-11-2026 15:43",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -572,7 +588,7 @@
    "aantalVoetbal": 4,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "29-11-2026 13:48",
+   "bijgewerkt": "30-11-2026 15:43",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -649,7 +665,7 @@
    "aantalVoetbal": 2,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "29-11-2026 13:48",
+   "bijgewerkt": "30-11-2026 15:43",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -683,6 +699,35 @@
      },
      "kkThuis": "1",
      "kkUit": "3"
+    }
+   ]
+  },
+  "2027-02-28": {
+   "datum": "2027-02-28",
+   "dienstStart": "13:00",
+   "eersteWedstrijd": "14:00",
+   "laatsteEinde": "15:45",
+   "aantalVoetbal": 1,
+   "aantalHandbal": 0,
+   "kleedkamersCompleet": true,
+   "bijgewerkt": "30-11-2026 15:43",
+   "bron": "spartanen.nl + Sportlink (automatisch)",
+   "momenten": [
+    {
+     "id": "v1400-Spartanen1",
+     "klaar": "14:45",
+     "aanvang": "14:00",
+     "drank": "thee",
+     "sport": "voetbal",
+     "thuis": "Spartanen 1",
+     "uit": "Victoria O 1",
+     "veld": "veld A",
+     "bekers": {
+      "thuis": 16,
+      "uit": 16
+     },
+     "kkThuis": "6-8",
+     "kkUit": "4-5"
     }
    ]
   }
