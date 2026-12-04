@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "03-12-2026 04:19",
+ "bijgewerkt": "04-12-2026 05:53",
  "bron": "spartanen.nl + Sportlink (automatisch)",
  "dagen": {
   "2026-12-05": {
@@ -10,7 +10,7 @@
    "aantalVoetbal": 11,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "03-12-2026 04:19",
+   "bijgewerkt": "04-12-2026 05:53",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -183,7 +183,7 @@
    "aantalVoetbal": 1,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "03-12-2026 04:19",
+   "bijgewerkt": "04-12-2026 05:53",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -212,7 +212,7 @@
    "aantalVoetbal": 5,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "03-12-2026 04:19",
+   "bijgewerkt": "04-12-2026 05:53",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -301,11 +301,11 @@
    "datum": "2026-12-13",
    "dienstStart": "10:30",
    "eersteWedstrijd": "11:30",
-   "laatsteEinde": "15:45",
-   "aantalVoetbal": 2,
+   "laatsteEinde": "13:15",
+   "aantalVoetbal": 1,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "03-12-2026 04:19",
+   "bijgewerkt": "04-12-2026 05:53",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -323,22 +323,6 @@
      },
      "kkThuis": "1",
      "kkUit": "3"
-    },
-    {
-     "id": "v1400-Spartanen6",
-     "klaar": "14:45",
-     "aanvang": "14:00",
-     "drank": "thee",
-     "sport": "voetbal",
-     "thuis": "Spartanen 6",
-     "uit": "s.v. Enkhuizen 8",
-     "veld": "veld A",
-     "bekers": {
-      "thuis": 16,
-      "uit": 16
-     },
-     "kkThuis": "8",
-     "kkUit": "5"
     }
    ]
   },
@@ -350,7 +334,7 @@
    "aantalVoetbal": 3,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "03-12-2026 04:19",
+   "bijgewerkt": "04-12-2026 05:53",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -411,7 +395,7 @@
    "aantalVoetbal": 2,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "03-12-2026 04:19",
+   "bijgewerkt": "04-12-2026 05:53",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -456,7 +440,7 @@
    "aantalVoetbal": 1,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "03-12-2026 04:19",
+   "bijgewerkt": "04-12-2026 05:53",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -485,7 +469,7 @@
    "aantalVoetbal": 2,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "03-12-2026 04:19",
+   "bijgewerkt": "04-12-2026 05:53",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -530,7 +514,7 @@
    "aantalVoetbal": 2,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "03-12-2026 04:19",
+   "bijgewerkt": "04-12-2026 05:53",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -575,7 +559,7 @@
    "aantalVoetbal": 4,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "03-12-2026 04:19",
+   "bijgewerkt": "04-12-2026 05:53",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -652,7 +636,7 @@
    "aantalVoetbal": 2,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "03-12-2026 04:19",
+   "bijgewerkt": "04-12-2026 05:53",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -689,6 +673,35 @@
     }
    ]
   },
+  "2027-02-21": {
+   "datum": "2027-02-21",
+   "dienstStart": "13:00",
+   "eersteWedstrijd": "14:00",
+   "laatsteEinde": "15:45",
+   "aantalVoetbal": 1,
+   "aantalHandbal": 0,
+   "kleedkamersCompleet": true,
+   "bijgewerkt": "04-12-2026 05:53",
+   "bron": "spartanen.nl + Sportlink (automatisch)",
+   "momenten": [
+    {
+     "id": "v1400-Spartanen6",
+     "klaar": "14:45",
+     "aanvang": "14:00",
+     "drank": "thee",
+     "sport": "voetbal",
+     "thuis": "Spartanen 6",
+     "uit": "s.v. Enkhuizen 8",
+     "veld": "veld A",
+     "bekers": {
+      "thuis": 16,
+      "uit": 16
+     },
+     "kkThuis": "8",
+     "kkUit": "5"
+    }
+   ]
+  },
   "2027-02-28": {
    "datum": "2027-02-28",
    "dienstStart": "13:00",
@@ -697,7 +710,7 @@
    "aantalVoetbal": 1,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "03-12-2026 04:19",
+   "bijgewerkt": "04-12-2026 05:53",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
