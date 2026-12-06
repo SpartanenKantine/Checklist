@@ -1,84 +1,7 @@
 {
- "bijgewerkt": "05-12-2026 13:48",
+ "bijgewerkt": "06-12-2026 13:45",
  "bron": "spartanen.nl + Sportlink (automatisch)",
  "dagen": {
-  "2026-12-05": {
-   "datum": "2026-12-05",
-   "dienstStart": "09:15",
-   "eersteWedstrijd": "10:15",
-   "laatsteEinde": "16:05",
-   "aantalVoetbal": 4,
-   "aantalHandbal": 0,
-   "kleedkamersCompleet": true,
-   "bijgewerkt": "05-12-2026 13:48",
-   "bron": "spartanen.nl + Sportlink (automatisch)",
-   "momenten": [
-    {
-     "id": "v1015-SpartanenO103",
-     "klaar": "10:42",
-     "aanvang": "10:15",
-     "drank": "limonade",
-     "sport": "voetbal",
-     "thuis": "Spartanen O10-3",
-     "uit": "De Wherevogels O10-4",
-     "veld": "veld B A2",
-     "bekers": {
-      "thuis": 10,
-      "uit": 10
-     },
-     "kkThuis": "8",
-     "kkUit": "5"
-    },
-    {
-     "id": "v1245-SpartanenO153",
-     "klaar": "13:20",
-     "aanvang": "12:45",
-     "drank": "limonade",
-     "sport": "voetbal",
-     "thuis": "Spartanen O15-3",
-     "uit": "Valken de O15-2",
-     "veld": "veld A",
-     "bekers": {
-      "thuis": 16,
-      "uit": 16
-     },
-     "kkThuis": "1",
-     "kkUit": "3"
-    },
-    {
-     "id": "v1330-SpartanenO161",
-     "klaar": "14:10",
-     "aanvang": "13:30",
-     "drank": "limonade",
-     "sport": "voetbal",
-     "thuis": "Spartanen O16-1",
-     "uit": "ALC O16-1",
-     "veld": "veld B",
-     "bekers": {
-      "thuis": 16,
-      "uit": 16
-     },
-     "kkThuis": "8",
-     "kkUit": "5"
-    },
-    {
-     "id": "v1430-SpartanenO171",
-     "klaar": "15:10",
-     "aanvang": "14:30",
-     "drank": "limonade",
-     "sport": "voetbal",
-     "thuis": "Spartanen O17-1",
-     "uit": "VVW O17-1",
-     "veld": "veld A",
-     "bekers": {
-      "thuis": 16,
-      "uit": 16
-     },
-     "kkThuis": "7",
-     "kkUit": "2"
-    }
-   ]
-  },
   "2026-12-06": {
    "datum": "2026-12-06",
    "dienstStart": "10:30",
@@ -87,7 +10,7 @@
    "aantalVoetbal": 1,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "05-12-2026 13:48",
+   "bijgewerkt": "06-12-2026 13:45",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -116,7 +39,7 @@
    "aantalVoetbal": 6,
    "aantalHandbal": 0,
    "kleedkamersCompleet": false,
-   "bijgewerkt": "05-12-2026 13:48",
+   "bijgewerkt": "06-12-2026 13:45",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -224,7 +147,7 @@
    "aantalVoetbal": 1,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "05-12-2026 13:48",
+   "bijgewerkt": "06-12-2026 13:45",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -253,7 +176,7 @@
    "aantalVoetbal": 3,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "05-12-2026 13:48",
+   "bijgewerkt": "06-12-2026 13:45",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -314,7 +237,7 @@
    "aantalVoetbal": 2,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "05-12-2026 13:48",
+   "bijgewerkt": "06-12-2026 13:45",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -359,7 +282,7 @@
    "aantalVoetbal": 1,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "05-12-2026 13:48",
+   "bijgewerkt": "06-12-2026 13:45",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -388,7 +311,7 @@
    "aantalVoetbal": 2,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "05-12-2026 13:48",
+   "bijgewerkt": "06-12-2026 13:45",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -433,7 +356,7 @@
    "aantalVoetbal": 2,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "05-12-2026 13:48",
+   "bijgewerkt": "06-12-2026 13:45",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -478,7 +401,7 @@
    "aantalVoetbal": 4,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "05-12-2026 13:48",
+   "bijgewerkt": "06-12-2026 13:45",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -555,7 +478,7 @@
    "aantalVoetbal": 2,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "05-12-2026 13:48",
+   "bijgewerkt": "06-12-2026 13:45",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -600,7 +523,7 @@
    "aantalVoetbal": 1,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "05-12-2026 13:48",
+   "bijgewerkt": "06-12-2026 13:45",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
@@ -629,7 +552,7 @@
    "aantalVoetbal": 1,
    "aantalHandbal": 0,
    "kleedkamersCompleet": true,
-   "bijgewerkt": "05-12-2026 13:48",
+   "bijgewerkt": "06-12-2026 13:45",
    "bron": "spartanen.nl + Sportlink (automatisch)",
    "momenten": [
     {
