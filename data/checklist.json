@@ -90,8 +90,8 @@
   {
    "id": "za-s6",
    "fase": "start",
-   "tekst": "Indien er geen gastronormbakken klaarstaan met ham/kaas/kipfilet dan vul je deze vanuit de koelkast, ~15/~40/~15 per weekend",
-   "info": "Pak de ham, kaas en kipfilet uit de koelkast en vul de gastronormbakken met ongeveer 15 plakken ham, 40 plakken kaas en 15 plakken kipfilet. Dat is genoeg voor het hele weekend. Dek de bakken af en zet ze in de koelopzet.",
+   "tekst": "Indien er geen gastronormbakken klaarstaan met ham/kaas/kipfilet dan vul je deze vanuit de koelkast, ~{ham}/~{kaas}/~{kip} voor dit weekend",
+   "info": "Pak de ham, kaas en kipfilet uit de koelkast en vul de gastronormbakken met ongeveer {ham} plakken ham, {kaas} plakken kaas en {kip} plakken kipfilet. Dat is berekend op ongeveer {tostiWeekend} tosti's dit weekend (2 plakken kaas per tosti). Dek de bakken af en zet ze in de koelopzet; zaterdagavond gaan ze afgedekt de koelkast in voor zondag.",
    "dagen": [
     "ma",
     "di",
@@ -140,6 +140,21 @@
     "vr",
     "za"
    ]
+  },
+  {
+   "id": "za-s11",
+   "fase": "start",
+   "tekst": "Het eerste speelt vandaag thuis: haal patat, {frikandellenVandaag} frikandellen, {kroketVandaag} kroketten en {kipburgersVandaag} kipburgers uit de vriezer voor het frituren",
+   "info": "Vandaag speelt {selectieTeam} thuis tegen {selectieUit}, dus vanaf een half uur voor de aftrap wordt er gefrituurd. Ter indicatie (verkoop bij thuiswedstrijden van het 1e): ongeveer {patatVandaag} porties patat. Leg alles in de diepe 2/3 gastronormbakken, dek ze af en zet ze in de koelkast om te ontdooien. Ontdooid mag niet terug de vriezer in.",
+   "dagen": [
+    "ma",
+    "di",
+    "wo",
+    "do",
+    "vr",
+    "za"
+   ],
+   "alleenSelectieThuis": true
   },
   {
    "id": "zo-s9",
@@ -211,6 +226,85 @@
    "naarMaandag": true
   },
   {
+   "id": "za-t8",
+   "fase": "tijdens",
+   "tekst": "Frituur aan, olie gecontroleerd op kleur en niveau",
+   "info": "Het eerste speelt vandaag thuis, dus vanaf een half uur voor de aftrap wordt er gefrituurd. Controleer eerst de olie: is die donker, schuimt die of ruikt die verbrand, dan moet de olie vervangen worden. Het oliepeil moet tussen de min- en maxstreep staan. Het duurt 10 tot 15 minuten voordat de olie op 175 °C is.",
+   "dagen": [
+    "ma",
+    "di",
+    "wo",
+    "do",
+    "vr",
+    "za"
+   ],
+   "alleenSelectieThuis": true,
+   "tijd": {
+    "min": -30,
+    "ref": "selectieAanvang"
+   }
+  },
+  {
+   "id": "za-t9",
+   "fase": "tijdens",
+   "tekst": "Zet de sla klaar in de koelopzet",
+   "info": "Haal de gesneden sla uit de koelkast en zet een bakje in de koelopzet voor de broodjes kipburger en bal. Gebruik eerst de oudste sla (kijk naar de datum).",
+   "dagen": [
+    "ma",
+    "di",
+    "wo",
+    "do",
+    "vr",
+    "za"
+   ],
+   "alleenSelectieThuis": true,
+   "tijd": {
+    "min": -30,
+    "ref": "selectieAanvang"
+   }
+  },
+  {
+   "id": "r1-v1",
+   "fase": "tijdens",
+   "tekst": "De thee/limonade klaar gezet voor de rust van het eerste?",
+   "info": "In de rust van het eerste komt het publiek in één keer naar de bar. Zet de thee voor de spelers en staf klaar (zie het tabblad Limonade & thee) en zorg dat de bar klaarstaat voor de drukte.",
+   "alleenSelectieThuis": true,
+   "tijd": {
+    "min": -15,
+    "ref": "selectieRust"
+   }
+  },
+  {
+   "id": "r1-v2",
+   "fase": "tijdens",
+   "tekst": "Staan er {koffieRust1} koffie en {theeRust1} theewater klaar voor de rust van het eerste?",
+   "info": "Bij een thuiswedstrijd van het eerste wil in de rust veel publiek tegelijk koffie of thee. Zet {koffieRust1} verse koffie en {theeRust1} heet theewater klaar, zodat niemand hoeft te wachten. Bij derby's en andere wedstrijden met veel publiek (zie \"drukkeTegenstanders\" in checklist.json) rekent het bord met drie keer zoveel; dat kan oplopen tot 5 potten.",
+   "alleenSelectieThuis": true,
+   "tijd": {
+    "min": -15,
+    "ref": "selectieRust"
+   }
+  },
+  {
+   "id": "za-t10",
+   "fase": "tijdens",
+   "tekst": "Laatste ronde frituur, probeer uit te verkopen, alles wat ontdooid is kan niet meer ingevroren worden",
+   "info": "Kijk tegen het einde van de dag wat er nog ontdooid ligt en probeer dat te verkopen, bijvoorbeeld door het aan te bieden aan de bar. Ontdooide snacks mogen niet terug de vriezer in; wat overblijft moet weg.",
+   "dagen": [
+    "ma",
+    "di",
+    "wo",
+    "do",
+    "vr",
+    "za"
+   ],
+   "alleenSelectieThuis": true,
+   "tijd": {
+    "min": -60,
+    "ref": "laatsteEinde"
+   }
+  },
+  {
    "id": "t1",
    "fase": "tijdens",
    "tekst": "Frituur aan, olie gecontroleerd op kleur en niveau",
@@ -255,6 +349,26 @@
    "dagen": [
     "zo"
    ],
+   "tijd": {
+    "min": 0,
+    "ref": "laatsteEinde"
+   },
+   "naarMaandag": true
+  },
+  {
+   "id": "za-a12",
+   "fase": "afsluiten",
+   "tekst": "Frituur uit en afgedekt",
+   "info": "Zet na de laatste bestelling de frituur uit, laat de olie afkoelen en doe de deksel erop. Nooit water in of bij hete olie!",
+   "dagen": [
+    "ma",
+    "di",
+    "wo",
+    "do",
+    "vr",
+    "za"
+   ],
+   "alleenSelectieThuis": true,
    "tijd": {
     "min": 0,
     "ref": "laatsteEinde"
@@ -400,7 +514,7 @@
   ]
  },
  "verwachting": {
-  "uitleg": "Verwachte drukte voor de {plaatshouders} in de checklist. Bron: Twelve-verkoop sep 2024 - dec 2026 (zie project 'verkoop-per-weekenddag'). Zaterdag/doordeweeks: per wedstrijd op het sportpark. Zondag: vaste basis, plus extra als het selectieteam thuis speelt. Pas de getallen hier aan als de praktijk anders blijkt. Een zondag met minder dan 3 wedstrijden (zonder het selectieteam) telt naar verhouding minder, minimaal 40%.",
+  "uitleg": "Verwachte drukte voor de {plaatshouders} in de checklist. Bron: Twelve-verkoop sep 2024 - dec 2026 (zie project 'verkoop-per-weekenddag'). Zaterdag/doordeweeks: per wedstrijd op het sportpark. Zondag: vaste basis, plus extra als het selectieteam thuis speelt. Pas de getallen hier aan als de praktijk anders blijkt. Een zondag met minder dan 3 wedstrijden (zonder het selectieteam) telt naar verhouding minder, minimaal 40%. Ham/kaas/kipfilet: 2 plakken kaas per tosti voor vandaag + morgen, ham en kipfilet elk 15 op 40 plakken kaas. Rust van het eerste: half van het extra publiek in één keer; tegenstanders in 'drukkeTegenstanders' (deel van de clubnaam, bijv. \"Enkhuizen\") tellen drie keer zo zwaar.",
   "selectieTeam": "Spartanen 1",
   "koffiePerWedstrijd": 22,
   "koffieZondag": 40,
@@ -430,6 +544,12 @@
   "frikandelZondag": 9,
   "frikandelSelectieThuis": 3,
   "zondagNormaalAantal": 3,
-  "zondagMinFactor": 0.4
+  "zondagMinFactor": 0.4,
+  "kaasPerTosti": 2,
+  "hamPerKaas": 0.375,
+  "kipPerKaas": 0.375,
+  "aandeelRustSelectie": 0.5,
+  "derbyFactor": 3,
+  "drukkeTegenstanders": []
  }
 }
