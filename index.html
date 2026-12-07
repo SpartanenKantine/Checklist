@@ -155,6 +155,7 @@ const label=s=>{const d=new Date(s+'T12:00');return DAGNAAM[d.getDay()]+' '+d.ge
 const labelVol=s=>{const d=new Date(s+'T12:00');return DAGVOL[d.getDay()]+' '+d.getDate()+' '+MAAND[d.getMonth()]};
 const toMin=t=>{const [h,m]=t.split(':').map(Number);return h*60+m};
 const fromMin=x=>pad(Math.floor(x/60))+':'+pad(x%60);
+const voorDag=(it,day)=>!it.dagen||it.dagen.includes(DAGNAAM[new Date(day+'T12:00').getDay()]);
 const localStamp=()=>new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,16);
 
 /* ---------- opslag op deze iPad ---------- */
@@ -194,7 +195,7 @@ function doorgeschoven(ma){ // niet-afgevinkte weekendtaken (of afgevinkt vanaf 
   const c=state.clean; if(!c)return [];
   const out=[];
   weekendVan(ma).forEach(day=>{
-    c.items.filter(it=>it.naarMaandag).forEach(it=>{
+    c.items.filter(it=>it.naarMaandag&&voorDag(it,day)).forEach(it=>{
       const id='c-'+it.id, at=doneAt(day,id);
       if(!at||at.slice(0,10)>=ma) out.push({day,it,id,done:!!at,at});
     });
@@ -263,7 +264,9 @@ function renderDrinks(doc){
 }
 function refTime(doc,w){ if(!w||!doc)return null;
   if(w.vast){const t=toMin(w.vast),s=toMin(doc.dienstStart);return {t:Math.max(t,s),vervroegd:t<s}}
-  const base=doc[w.ref]; if(!base)return null; return {t:toMin(base)+(w.min||0)} }
+  let base=doc[w.ref];
+if(w.ref==='eersteRust'){const ks=(doc.momenten||[]).map(m=>m.klaar).filter(Boolean).sort();base=ks[0]||doc.eersteWedstrijd}
+if(!base)return null; return {t:toMin(base)+(w.min||0)} }
 function activePlaylist(day){
   const m=state.muziek; if(!m)return null; const md=(day||today()).slice(5);
   const inR=p=>p.van<=p.tot?(md>=p.van&&md<=p.tot):(md>=p.van||md<=p.tot);
@@ -305,7 +308,7 @@ function renderClean(doc){
   const now=toMin(hm()),isToday=day===today();let tot=0,done=0;
   c.fases.forEach(f=>{
     const ft=refTime(doc,f.wanneer);
-    const items=c.items.map((it,i)=>({it,i,rt:refTime(doc,it.tijd)})).filter(x=>x.it.fase===f.id);
+    const items=c.items.map((it,i)=>({it,i,rt:refTime(doc,it.tijd)})).filter(x=>x.it.fase===f.id&&voorDag(x.it,day));
     if(!items.length)return;
     const base=ft?ft.t:0;items.sort((x,y)=>((x.rt?x.rt.t:base)-(y.rt?y.rt.t:base))||x.i-y.i);
     const sec=document.createElement('div');sec.className='section';
