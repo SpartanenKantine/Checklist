@@ -56,7 +56,7 @@
    "id": "s3",
    "fase": "start",
    "tekst": "Zet {koffieStart} koffie en {theeStart} theewater",
-   "info": "Verwachting voor vandaag ({uitleg}). Begin met {koffieStart} koffie en {theeStart} theewater en zet daarna liever vaker vers dan veel tegelijk: koffie die lang staat wordt weggegooid. Ongeveer 3 op de 4 kopjes is koffie."
+   "info": "Verwachting voor vandaag ({uitleg}). Begin met {koffieStart} koffie en {theeStart} theewater en zet daarna liever vaker vers dan veel tegelijk: koffie die lang staat wordt weggegooid. Ongeveer 9 op de 10 kopjes is koffie."
   },
   {
    "id": "s4",
@@ -229,7 +229,7 @@
    "id": "za-t8",
    "fase": "tijdens",
    "tekst": "Frituur aan, olie gecontroleerd op kleur en niveau",
-   "info": "Het eerste speelt vandaag thuis, dus vanaf een half uur voor de aftrap wordt er gefrituurd. Controleer eerst de olie: is die donker, schuimt die of ruikt die verbrand, dan moet de olie vervangen worden. Het oliepeil moet tussen de min- en maxstreep staan. Het duurt 10 tot 15 minuten voordat de olie op 175 °C is.",
+   "info": "Het eerste speelt vandaag thuis, dus vanaf een half uur voor de aftrap wordt er gefrituurd en de keuken blijft open tot ongeveer {keukenTot}. Controleer eerst de olie: is die donker, schuimt die of ruikt die verbrand, dan moet de olie vervangen worden. Het oliepeil moet tussen de min- en maxstreep staan. Het duurt 10 tot 15 minuten voordat de olie op 175 °C is.",
    "dagen": [
     "ma",
     "di",
@@ -278,7 +278,7 @@
    "id": "r1-v2",
    "fase": "tijdens",
    "tekst": "Staan er {koffieRust1} koffie en {theeRust1} theewater klaar voor de rust van het eerste?",
-   "info": "Bij een thuiswedstrijd van het eerste wil in de rust veel publiek tegelijk koffie of thee. Zet {koffieRust1} verse koffie en {theeRust1} heet theewater klaar, zodat niemand hoeft te wachten. Bij derby's en andere wedstrijden met veel publiek (zie \"drukkeTegenstanders\" in checklist.json) rekent het bord met drie keer zoveel; dat kan oplopen tot 5 potten.",
+   "info": "Bij een thuiswedstrijd van het eerste wil in de rust veel publiek tegelijk koffie of thee. Zet {koffieRust1} verse koffie en {theeRust1} heet theewater klaar, zodat niemand hoeft te wachten. Bij derby's en andere wedstrijden met veel publiek (zie \"drukkeTegenstanders\" in checklist.json) rekent het bord met twee keer zoveel; dat komt uit op ongeveer 5 potten.",
    "alleenSelectieThuis": true,
    "tijd": {
     "min": -15,
@@ -514,12 +514,12 @@
   ]
  },
  "verwachting": {
-  "uitleg": "Verwachte drukte voor de {plaatshouders} in de checklist. Bron: Twelve-verkoop sep 2024 - dec 2026 (zie project 'verkoop-per-weekenddag'). Zaterdag/doordeweeks: per wedstrijd op het sportpark. Zondag: vaste basis, plus extra als het selectieteam thuis speelt. Pas de getallen hier aan als de praktijk anders blijkt. Een zondag met minder dan 3 wedstrijden (zonder het selectieteam) telt naar verhouding minder, minimaal 40%. Ham/kaas/kipfilet: 2 plakken kaas per tosti voor vandaag + morgen, ham en kipfilet elk 15 op 40 plakken kaas. Rust van het eerste: half van het extra publiek in één keer; tegenstanders in 'drukkeTegenstanders' (deel van de clubnaam, bijv. \"Enkhuizen\") tellen drie keer zo zwaar.",
+  "uitleg": "Verwachte drukte voor de {plaatshouders} in de checklist. Bron: Twelve-verkoop sep 2024 - dec 2026 (zie project 'verkoop-per-weekenddag'). Zaterdag/doordeweeks: per wedstrijd op het sportpark. Zondag: vaste basis, plus extra als het selectieteam thuis speelt. Pas de getallen hier aan als de praktijk anders blijkt. Een zondag met minder dan 3 wedstrijden (zonder het selectieteam) telt naar verhouding minder, minimaal 40%. Ham/kaas/kipfilet: 2 plakken kaas per tosti voor vandaag + morgen, ham en kipfilet elk 15 op 40 plakken kaas. Rust van het eerste: half van het extra publiek in één keer; tegenstanders in 'drukkeTegenstanders' (deel van de clubnaam, bijv. \"Enkhuizen\") tellen twee keer zo zwaar. Koffie/thee: 9 op de 10 is koffie; leden drinken ook koffie en thee die niet via de kassa gaat, daarom rekent het bord met 1,3 keer de kassaverkoop (inkoop: 80 kg koffie per jaar). Speelt het selectieteam thuis op een andere dag dan zondag, dan blijft de keuken open tot keukenTotSelectieThuis en schuiven 'laatste ronde frituur', 'frituur uit' en het einde van de dienst mee.",
   "selectieTeam": "Spartanen 1",
   "koffiePerWedstrijd": 22,
   "koffieZondag": 40,
   "koffieSelectieThuis": 45,
-  "aandeelKoffie": 0.75,
+  "aandeelKoffie": 0.9,
   "koppenPerPot": 12,
   "koppenPerThermoskan": 14,
   "aandeelStart": 0.15,
@@ -549,7 +549,9 @@
   "hamPerKaas": 0.375,
   "kipPerKaas": 0.375,
   "aandeelRustSelectie": 0.5,
-  "derbyFactor": 3,
-  "drukkeTegenstanders": []
+  "derbyFactor": 2,
+  "drukkeTegenstanders": [],
+  "nietGeregistreerdFactor": 1.3,
+  "keukenTotSelectieThuis": "22:00"
  }
 }
