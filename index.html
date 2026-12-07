@@ -266,6 +266,7 @@ function refTime(doc,w){ if(!w||!doc)return null;
   if(w.vast){const t=toMin(w.vast),s=toMin(doc.dienstStart);return {t:Math.max(t,s),vervroegd:t<s}}
   let base=doc[w.ref];
 if(w.ref==='eersteRust'){const ks=(doc.momenten||[]).map(m=>m.klaar).filter(Boolean).sort();base=ks[0]||doc.eersteWedstrijd}
+if(w.ref==='selectieAanvang'||w.ref==='selectieRust'){const sm=selectieMoment(doc);base=sm?(w.ref==='selectieAanvang'?sm.aanvang:sm.klaar):null}
 if(!base)return null; return {t:toMin(base)+(w.min||0)} }
 function activePlaylist(day){
   const m=state.muziek; if(!m)return null; const md=(day||today()).slice(5);
@@ -302,7 +303,8 @@ function spotifyExtra(it,day){
   return out;
 }
 /* ---------- verwachte drukte (voor {plaatshouders} in de checklist) ---------- */
-function verwachting(doc,day){
+function selectieMoment(doc){const v=(state.clean&&state.clean.verwachting)||{},sel=v.selectieTeam||'Spartanen 1';return (doc.momenten||[]).find(m=>(m.thuis||'').trim()===sel)||null}
+function verwachting(doc,day,alleenVandaag){
 const c=state.clean||{},v=c.verwachting||{};if(!doc)return null;
 const sel=v.selectieTeam||'Spartanen 1',ms=doc.momenten||[];
 const zo=new Date(day+'T12:00').getDay()===0;
@@ -323,9 +325,25 @@ r.tosti=Math.round(zo?num('tostiZondag',20)*f:Math.max(num('tostiMin',10),num('t
 r.casino=Math.max(1,up(r.tosti*2/num('sneetjesPerBrood',20)));
 r.bolletjes=Math.round((zo?num('broodjesZondag',42)*f:num('broodjesZaterdag',5))+S*num('broodjesSelectieThuis',40));
 r.puntjes=Math.round((zo?num('hotdogsZondag',8)*f:num('hotdogsZaterdag',5))+S*num('hotdogsSelectieThuis',7));
+// rust van het selectieteam (meer publiek; drukke tegenstanders/derby's tellen zwaarder)
+const smo=selectieMoment(doc),tg=(smo&&smo.uit||'').toLowerCase();
+const derby=!!smo&&(v.drukkeTegenstanders||[]).some(x=>x&&tg.includes(String(x).toLowerCase()));
+r.derby=derby;const D=derby?num('derbyFactor',3):1;
+r.koffieRust1=pot1(Math.max(1,up(num('koffieSelectieThuis',45)*num('aandeelKoffie',.75)*num('aandeelRustSelectie',.5)*D/pot)),'pot','potten');
+r.theeRust1=pot1(Math.max(1,up(num('koffieSelectieThuis',45)*(1-num('aandeelKoffie',.75))*num('aandeelRustSelectie',.5)*D/kan)),'thermoskan','thermoskannen');
+r.selectieUit=smo?smo.uit:'';r.selectieTeam=sel;
+// snacks voor vandaag als het selectieteam thuis speelt (niet-zondag)
+r.frikandellenVandaag=Math.round(num('frikandelZondag',9)+num('frikandelSelectieThuis',3));
+r.kroketVandaag=Math.round(num('kroketZondag',11)+num('kroketSelectieThuis',6));
+r.kipburgersVandaag=Math.round(num('kipburgersZondag',20)+num('kipburgersSelectieThuis',19));
+r.patatVandaag=Math.round(num('patatZondag',12)+num('patatSelectieThuis',13));
 r.uitleg=(zo?'zondag':'speeldag')+' met '+n+' wedstrijd'+(n===1?'':'en')+(selThuis?' + thuiswedstrijd '+sel:'')+': verwacht ca. '+r.koppen+' kopjes koffie/thee, '+r.tosti+' tosti’s en '+r.bolletjes+' broodjes';
+if(alleenVandaag)return r;
 // morgen (voor wat uit de vriezer moet)
 const mo=addDays(day,1),md=state.dagen[mo];
+const rm=md?verwachting(md,mo,true):null,tw=r.tosti+(rm&&!zo?rm.tosti:0);
+r.kaas=Math.round(tw*num('kaasPerTosti',2));r.ham=Math.round(r.kaas*num('hamPerKaas',.375));r.kip=Math.round(r.kaas*num('kipPerKaas',.375));
+r.tostiWeekend=tw;
 if(md){const mThuis=(md.momenten||[]).some(m=>(m.thuis||'').trim()===sel),M=mThuis?1:0;
 const g=zf(Math.max(0,(md.aantalVoetbal||0)+(md.aantalHandbal||0)-M));r.morgenSpeeldag=true;
 r.frikandellen=Math.round(num('frikandelZondag',9)*g+M*num('frikandelSelectieThuis',3));
@@ -345,7 +363,7 @@ function renderClean(doc){
 const vw=verwachting(doc,day);
   c.fases.forEach(f=>{
     const ft=refTime(doc,f.wanneer);
-    const items=c.items.map((it,i)=>({it,i,rt:refTime(doc,it.tijd)})).filter(x=>x.it.fase===f.id&&voorDag(x.it,day));
+    const items=c.items.map((it,i)=>({it,i,rt:refTime(doc,it.tijd)})).filter(x=>x.it.fase===f.id&&voorDag(x.it,day)&&(!x.it.alleenSelectieThuis||(vw&&vw.selThuis)));
     if(!items.length)return;
     const base=ft?ft.t:0;items.sort((x,y)=>((x.rt?x.rt.t:base)-(y.rt?y.rt.t:base))||x.i-y.i);
     const sec=document.createElement('div');sec.className='section';
