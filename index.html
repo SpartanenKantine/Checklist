@@ -301,11 +301,48 @@ function spotifyExtra(it,day){
   else{const w=document.createElement('div');w.className='when';w.textContent='Spotify-link volgt';out.push(w)}
   return out;
 }
+/* ---------- verwachte drukte (voor {plaatshouders} in de checklist) ---------- */
+function verwachting(doc,day){
+const c=state.clean||{},v=c.verwachting||{};if(!doc)return null;
+const sel=v.selectieTeam||'Spartanen 1',ms=doc.momenten||[];
+const zo=new Date(day+'T12:00').getDay()===0;
+const selThuis=ms.some(m=>(m.thuis||'').trim()===sel);
+const n=Math.max(0,(doc.aantalVoetbal||0)+(doc.aantalHandbal||0)-(selThuis?1:0));
+const S=selThuis?1:0, up=Math.ceil, num=(k,d)=>typeof v[k]==='number'?v[k]:d;
+const zf=n2=>n2>=num('zondagNormaalAantal',3)?1:Math.max(num('zondagMinFactor',.4),n2/num('zondagNormaalAantal',3)); // rustige zondag: minder
+const f=zo?zf(n):1;
+const pot1=(x,a,b)=>x+' '+(x===1?a:b);
+const kop=zo?num('koffieZondag',40)*f:num('koffiePerWedstrijd',22)*n;
+const r={selThuis,n,zondag:zo};
+r.koppen=Math.round(kop+S*num('koffieSelectieThuis',45));
+const kof=r.koppen*num('aandeelKoffie',.75),the=r.koppen-kof;
+const pot=num('koppenPerPot',12),kan=num('koppenPerThermoskan',14);
+r.koffieStart=pot1(Math.max(1,up(kof*num('aandeelStart',.15)/pot)),'pot','potten');r.theeStart=pot1(Math.max(1,up(the*num('aandeelStart',.15)/kan)),'thermoskan','thermoskannen');
+r.koffieRust=pot1(Math.max(1,up(kof*num('aandeelRust',.2)/pot)),'pot','potten');r.theeRust=pot1(Math.max(1,up(the*num('aandeelRust',.2)/kan)),'thermoskan','thermoskannen');
+r.tosti=Math.round(zo?num('tostiZondag',20)*f:Math.max(num('tostiMin',10),num('tostiPerWedstrijd',3.5)*n))+S*num('tostiSelectieThuis',12);
+r.casino=Math.max(1,up(r.tosti*2/num('sneetjesPerBrood',20)));
+r.bolletjes=Math.round((zo?num('broodjesZondag',42)*f:num('broodjesZaterdag',5))+S*num('broodjesSelectieThuis',40));
+r.puntjes=Math.round((zo?num('hotdogsZondag',8)*f:num('hotdogsZaterdag',5))+S*num('hotdogsSelectieThuis',7));
+r.uitleg=(zo?'zondag':'speeldag')+' met '+n+' wedstrijd'+(n===1?'':'en')+(selThuis?' + thuiswedstrijd '+sel:'')+': verwacht ca. '+r.koppen+' kopjes koffie/thee, '+r.tosti+' tosti’s en '+r.bolletjes+' broodjes';
+// morgen (voor wat uit de vriezer moet)
+const mo=addDays(day,1),md=state.dagen[mo];
+if(md){const mThuis=(md.momenten||[]).some(m=>(m.thuis||'').trim()===sel),M=mThuis?1:0;
+const g=zf(Math.max(0,(md.aantalVoetbal||0)+(md.aantalHandbal||0)-M));r.morgenSpeeldag=true;
+r.frikandellen=Math.round(num('frikandelZondag',9)*g+M*num('frikandelSelectieThuis',3));
+r.kroketten=Math.round(num('kroketZondag',11)*g+M*num('kroketSelectieThuis',6));
+r.kipburgers=Math.round(num('kipburgersZondag',20)*g+M*num('kipburgersSelectieThuis',19));
+r.patat=Math.round(num('patatZondag',12)*g+M*num('patatSelectieThuis',13));
+r.morgen=labelVol(mo)+(mThuis?' (thuiswedstrijd '+sel+')':' ('+sel+' niet thuis)');}
+else{r.frikandellen=r.kroketten=r.kipburgers=r.patat=0;r.morgen='morgen geen thuiswedstrijden';}
+return r;
+}
+function vul(t,x){return !t||!x?t:t.replace(/\{(\w+)\}/g,(a,k)=>x[k]!==undefined?String(x[k]):a)}
 function renderClean(doc){
   const box=$('clean');box.textContent='';
   const c=state.clean,day=state.sel;
   if(!c||!doc){box.innerHTML='<div class="empty">Nog geen checklist beschikbaar.</div>';$('c-clean').textContent='';return}
   const now=toMin(hm()),isToday=day===today();let tot=0,done=0;
+const vw=verwachting(doc,day);
   c.fases.forEach(f=>{
     const ft=refTime(doc,f.wanneer);
     const items=c.items.map((it,i)=>({it,i,rt:refTime(doc,it.tijd)})).filter(x=>x.it.fase===f.id&&voorDag(x.it,day));
@@ -315,7 +352,7 @@ function renderClean(doc){
     const h=document.createElement('h3');h.className='fase';const ht=document.createElement('span');ht.textContent=f.titel;h.appendChild(ht);
     if(ft){const t=document.createElement('span');t.className='fasetijd';t.textContent=(f.wanneer.label||'')+fromMin(ft.t);h.appendChild(t)}
     sec.appendChild(h);const l=document.createElement('div');l.className='list';
-    items.forEach(({it,rt})=>{const id='c-'+it.id;tot++;if(isDone(day,id))done++;
+    items.forEach(({it:it0,rt})=>{const geen=it0.alsGeenMorgen&&vw&&!vw.morgenSpeeldag;const it=Object.assign({},it0,{tekst:vul(geen?it0.alsGeenMorgen:it0.tekst,vw),info:vul(geen&&it0.infoGeenMorgen?it0.infoGeenMorgen:it0.info,vw)});const id='c-'+it.id;tot++;if(isDone(day,id))done++;
       l.appendChild(taskRow({day,id,it,tijd:rt?fromMin(rt.t):'',klein:rt&&rt.vervroegd?'bij start':'',
         due:isToday&&rt&&rt.t<=now,cls:it.spotify?'music':'',extra:spotifyExtra(it,day)}))});
     sec.appendChild(l);box.appendChild(sec)});
