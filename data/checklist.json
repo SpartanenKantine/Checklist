@@ -10,11 +10,11 @@
   },
   {
    "id": "voor",
-   "titel": "Voor de eerste wedstrijd",
+   "titel": "Voor de eerste rust",
    "wanneer": {
     "label": "uiterlijk ",
     "min": -15,
-    "ref": "eersteWedstrijd"
+    "ref": "eersteRust"
    }
   },
   {
@@ -28,7 +28,7 @@
   },
   {
    "id": "afsluiten",
-   "titel": "Afsluiten",
+   "titel": "Einde dienst",
    "wanneer": {
     "label": "na laatste wedstrijd ca. ",
     "min": 0,
@@ -38,98 +38,221 @@
  ],
  "items": [
   {
-   "fase": "start",
    "id": "s1",
-   "info": "Open de kantine met de sleutel uit de sleutelkast, zet het alarm uit met de code en doe de lichten in kantine, bar en keuken aan.",
-   "tekst": "Kantine open, lichten aan, alarm uit"
-  },
-  {
    "fase": "start",
-   "id": "s2",
-   "info": "Zet de koelkasten en de Gamko’s onder de bar aan (als ze uit stonden) en kijk op de thermometer: koelkasten horen op 7 °C of kouder te staan. Is het warmer, meld het bij de kantinecoördinator.",
-   "tekst": "Koelkasten en Gamko’s aan, temperatuur gecontroleerd"
-  },
-  {
-   "fase": "start",
-   "id": "s3",
-   "info": "Zet de Twelve-kassa aan en log in. Doe een testbetaling of controleer dat het pinapparaat verbinding heeft, zodat je bij de eerste klant niet voor verrassingen staat.",
-   "tekst": "Kassa (Twelve) aan en pinapparaat getest"
-  },
-  {
-   "fase": "start",
-   "id": "s4",
-   "info": "Zet het koffieapparaat aan zodat het op temperatuur komt, vul het waterreservoir en zet de waterkoker of heetwatertap aan voor de thee.",
-   "tekst": "Koffiemachine en theewater aan"
-  },
-  {
-   "fase": "start",
-   "id": "s5",
-   "info": "Open Spotify op deze iPad met de knop hieronder. Het bord kiest automatisch de afspeellijst die bij de periode hoort (bijv. Oktoberfest of Kerst). Houd het volume zo dat gesprekken aan de bar goed te voeren blijven.",
+   "tekst": "Bij opening is het alarm uit, zijn alle deuren van de kantine open? Staat de verlichting aan, speelt de muziek, staan de tv's aan?",
+   "info": "Zet het alarm uit met de code, open alle deuren van de kantine en doe de verlichting in kantine, bar en keuken aan. Start de muziek met de Spotify-knop hieronder: het bord kiest zelf de afspeellijst van de periode. Zet de tv's aan.",
    "spotify": {
     "thema": true
-   },
-   "tekst": "Muziek aan (afspeellijst van de periode)"
+   }
   },
   {
-   "fase": "voor",
+   "id": "s2",
+   "fase": "start",
+   "tekst": "Staat de koelopzet aan?",
+   "info": "De koelopzet moet op temperatuur zijn voordat je de gastronormbakken met ham, kaas en kipfilet erin zet. Staat hij uit, zet hem dan nu aan; hij heeft even nodig om koud te worden."
+  },
+  {
+   "id": "s3",
+   "fase": "start",
+   "tekst": "Zet … potten koffie en … thermoskannen theewater",
+   "info": "Ter indicatie (verkoop vorige seizoenen): op een zaterdag gaan er ongeveer 200 kopjes koffie/thee over de bar (rustig 150, druk 240), op zondag met een thuiswedstrijd van het 1e ongeveer 80 en anders ongeveer 40. Ongeveer 3 op de 4 is koffie. Zet liever vaker verse koffie dan veel tegelijk: koffie die lang staat wordt weggegooid."
+  },
+  {
+   "id": "s4",
+   "fase": "start",
+   "tekst": "Functioneert de kassa? Staat het volume van de muziek goed?",
+   "info": "Zet de kassa aan, log in en controleer of het pinapparaat verbinding heeft, zodat je bij de eerste klant niet voor verrassingen staat. Houd het volume van de muziek zo dat gesprekken aan de bar goed te voeren blijven."
+  },
+  {
+   "id": "za-s5",
+   "fase": "start",
+   "tekst": "Plaats de gastronormbakken met ham/kaas/kipfilet in de koelopzet, ligt het casinobrood .. stuks, de bolletjes … stuks en puntjes … stuks klaar?",
+   "info": "Ter indicatie: op een zaterdag worden ongeveer 30 tosti's verkocht (druk tot 45). Uit een casinobrood haal je 20 sneetjes, dus 10 tosti's: leg 3 tot 5 broden klaar. Op zaterdag gaan er maar een paar broodjes over de bar, een handvol bolletjes is genoeg.",
+   "dagen": [
+    "ma",
+    "di",
+    "wo",
+    "do",
+    "vr",
+    "za"
+   ]
+  },
+  {
+   "id": "zo-s5",
+   "fase": "start",
+   "tekst": "Plaats de gastronormbakken met ham/kaas/kipfilet in de koelopzet, ligt het casinobrood, de bolletjes en puntjes klaar?",
+   "info": "Ter indicatie op zondag: met een thuiswedstrijd van het 1e ongeveer 30 tosti's en 75 tot 100 broodjes, bij een uitwedstrijd ongeveer 20 tosti's en 50 tot 70 broodjes. Uit een casinobrood haal je 10 tosti's; bolletjes zitten per 20 in een zak.",
+   "dagen": [
+    "zo"
+   ]
+  },
+  {
+   "id": "za-s6",
+   "fase": "start",
+   "tekst": "Indien er geen gastronormbakken klaarstaan met ham/kaas/kipfilet dan vul je deze vanuit de koelkast, ~15/~40/~15 per weekend",
+   "info": "Pak de ham, kaas en kipfilet uit de koelkast en vul de gastronormbakken met ongeveer 15 plakken ham, 40 plakken kaas en 15 plakken kipfilet. Dat is genoeg voor het hele weekend. Dek de bakken af en zet ze in de koelopzet.",
+   "dagen": [
+    "ma",
+    "di",
+    "wo",
+    "do",
+    "vr",
+    "za"
+   ]
+  },
+  {
+   "id": "s7",
+   "fase": "start",
+   "tekst": "Vul de bain marie met kokend water uit de waterkoker zodat het water de bodem net niet raakt en zet deze aan",
+   "info": "Kook water in de waterkoker en giet het in de bain marie tot net onder de bodem van de gastronormbakken: de bakken moeten het water net niet raken. Zet de bain marie daarna aan, zodat het water warm blijft."
+  },
+  {
+   "id": "s8",
+   "fase": "start",
+   "tekst": "Zet de gastronormbakken met \"gehaktballen in jus\" en \"hotdog worsten in water\" in de bain marie",
+   "info": "De bakken staan afgedekt in de koelkast. Zet ze in de bain marie met de deksel erop. Het duurt ongeveer een uur voordat gehaktballen en worsten goed door en door warm zijn, dus doe dit meteen bij de start."
+  },
+  {
+   "id": "za-s9",
+   "fase": "start",
+   "tekst": "Indien er geen gastronormbak klaarstaat met \"gehaktballen in jus\" maak dan de jus",
+   "info": "Maak de jus met 65 gram juspoeder per 10 ballen, aanvullen met KOUD water tot 200 ml in de maatbeker, flink roeren met de garde, vul aan met kokend water tot 1 liter, blijf doorroeren en giet over de gehaktballen.",
+   "dagen": [
+    "ma",
+    "di",
+    "wo",
+    "do",
+    "vr",
+    "za"
+   ]
+  },
+  {
+   "id": "za-s10",
+   "fase": "start",
+   "tekst": "Indien er geen gastronormbak klaarstaat met \"hotdog worsten in water\" dan vul je deze met 2 potten worsten en vul aan met kokend water uit de waterkoker, zodat ze voldoende onderwater staan",
+   "info": "Giet het vocht uit de potten af, leg de worsten van 2 potten in een gastronormbak en giet er kokend water uit de waterkoker over tot ze helemaal onder staan. Zet de bak met deksel in de bain marie.",
+   "dagen": [
+    "ma",
+    "di",
+    "wo",
+    "do",
+    "vr",
+    "za"
+   ]
+  },
+  {
+   "id": "zo-s9",
+   "fase": "start",
+   "tekst": "Vul eventueel de gehaktballen aan als deze ontdooid zijn anders op=op, vul eventueel hotdogworsten bij",
+   "info": "Liggen er ontdooide gehaktballen in de koelkast, doe ze dan bij de jus in de bain marie. Bevroren ballen niet gebruiken: dan is op op. Ter indicatie: op een zondag met een thuiswedstrijd van het 1e gaan er ongeveer 13 broodjes bal over de bar, anders 7 à 9. Vul de hotdogworsten zo nodig aan uit een nieuwe pot.",
+   "dagen": [
+    "zo"
+   ]
+  },
+  {
    "id": "v1",
-   "info": "Maak limonade aan in de kannen (siroop en koud water, ongeveer 1 op 6) en zet de bekers en dienbladen klaar voor de rustmomenten. Hoeveel bekers per wedstrijd nodig zijn, zie je op het tabblad Limonade & thee.",
-   "tekst": "Limonade aangemaakt, bekers en dienbladen klaargezet",
-   "tijd": {
-    "min": -15,
-    "ref": "eersteWedstrijd"
-   }
-  },
-  {
    "fase": "voor",
+   "tekst": "De thee/limonade klaar gezet voor de rust?",
+   "info": "Maak limonade aan in de kannen (siroop en koud water, ongeveer 1 op 6) en zet thee voor de senioren. Zet bekers en dienbladen klaar. Hoe laat de rust begint en hoeveel bekers er per wedstrijd nodig zijn, zie je op het tabblad Limonade & thee."
+  },
+  {
    "id": "v2",
-   "info": "Vul de koelingen aan met frisdrank en bier, zet snoep en koek vooraan in de vitrine en controleer of de prijzen op het bord kloppen. Een kwartier voor de eerste wedstrijd moet alles klaar zijn voor publiek.",
-   "tekst": "Bar en vitrine aangevuld, kantine klaar voor publiek",
-   "tijd": {
-    "min": -15,
-    "ref": "eersteWedstrijd"
-   }
+   "fase": "voor",
+   "tekst": "Staan er ... Potten koffie … thermoskannen theewater klaar?",
+   "info": "Rond de rust en na de wedstrijden is het het drukst aan de bar. Zorg dat er dan verse koffie en heet theewater klaarstaat, zodat niemand hoeft te wachten."
   },
   {
-   "fase": "tijdens",
-   "id": "t1",
-   "info": "Zet om 12:00 de frituur aan. Controleer eerst de olie: is die donker, schuimt die of ruikt die verbrand, dan moet de olie vervangen worden. Het oliepeil moet tussen de min- en maxstreep staan. Het duurt 10 tot 15 minuten voordat de olie op 175 °C is.",
-   "tekst": "Frituur aan, olie gecontroleerd op kleur en niveau",
-   "tijd": {
-    "vast": "12:00"
-   }
+   "id": "v3",
+   "fase": "voor",
+   "tekst": "Is er voldoende casinobrood, bolletjes en puntjes ontdooid? Voldoende hotdogworsten?",
+   "info": "Kijk of het brood helemaal ontdooid is en of het genoeg is voor de rest van de dag (zie de aantallen bij het klaarleggen). Haal zo nodig extra uit de vriezer; brood ontdooit in ongeveer een half uur."
   },
   {
-   "fase": "tijdens",
+   "id": "za-v4",
+   "fase": "voor",
+   "tekst": "Haal 1 zak Patat en … frikandellen …. Kroketten en … kipburgers uit de vriezer en leg ze in de diepe 2/3 gastronormbakken",
+   "info": "Dit is voor de zondag. Ter indicatie (verkoop vorige seizoenen) op een zondag met een thuiswedstrijd van het 1e: ongeveer 25 tot 35 porties patat, 50 kipburgers, 15 tot 20 broodjes kroket en 10 tot 15 broodjes frikandel. Bij een uitwedstrijd ongeveer de helft. Leg ze in de diepe 2/3 gastronormbakken, dek ze af en zet ze in de koelkast om te ontdooien.",
+   "dagen": [
+    "ma",
+    "di",
+    "wo",
+    "do",
+    "vr",
+    "za"
+   ]
+  },
+  {
    "id": "t2",
-   "info": "Neem tussen de drukte door de tafels en de bar af met een schone doek en sop. Ruim lege glazen en bekers op zodat de kantine er netjes bij blijft.",
-   "tekst": "Tafels en bar tussendoor afgenomen"
+   "fase": "tijdens",
+   "tekst": "Tafels en bar tussendoor afnemen",
+   "info": "Neem tussen de drukte door de tafels en de bar af met een schone doek en sop. Ruim lege glazen en bekers op zodat de kantine er netjes bij blijft."
   },
   {
-   "fase": "tijdens",
    "id": "t3",
-   "info": "Is de vaatwasser klaar, ruim hem dan uit en vul hem opnieuw met vuile glazen en kopjes, zodat er altijd schoon glaswerk is.",
-   "tekst": "Vaatwasser geleegd en opnieuw gevuld"
+   "fase": "tijdens",
+   "tekst": "Vaatwasser geleegd en opnieuw gevuld",
+   "info": "Is de vaatwasser klaar, ruim hem dan uit en vul hem opnieuw met vuile glazen en kopjes, zodat er altijd schoon glaswerk is."
   },
   {
-   "fase": "tijdens",
    "id": "t4",
-   "info": "Kijk of de afvalbakken in de kantine en buiten vol raken. Leeg ze op tijd en doe er een nieuwe zak in.",
-   "tekst": "Afvalbakken gecontroleerd en zo nodig geleegd",
-   "naarMaandag": true
-  },
-  {
    "fase": "tijdens",
-   "id": "t5",
-   "info": "Loop een paar keer per dienst langs de toiletten. Vul toiletpapier en zeep bij en meld het als er iets kapot of erg vies is.",
-   "tekst": "Toiletten gecontroleerd (papier, zeep)",
+   "tekst": "Afvalbakken gecontroleerd en zo nodig geleegd",
+   "info": "Kijk of de afvalbakken in de kantine en buiten vol raken. Leeg ze op tijd en doe er een nieuwe zak in.",
    "naarMaandag": true
   },
   {
-   "fase": "afsluiten",
+   "id": "t5",
+   "fase": "tijdens",
+   "tekst": "Toiletten gecontroleerd, indien niet voldoende schoon actie ondernemen",
+   "info": "Loop een paar keer per dienst langs de toiletten. Vul toiletpapier en zeep bij. Is het vies, maak het dan schoon of vraag een collega; is er iets kapot, meld het bij de kantinecoördinator.",
+   "naarMaandag": true
+  },
+  {
+   "id": "t1",
+   "fase": "tijdens",
+   "tekst": "Frituur aan, olie gecontroleerd op kleur en niveau",
+   "info": "Controleer eerst de olie: is die donker, schuimt die of ruikt die verbrand, dan moet de olie vervangen worden. Het oliepeil moet tussen de min- en maxstreep staan. Het duurt 10 tot 15 minuten voordat de olie op 175 °C is.",
+   "dagen": [
+    "zo"
+   ],
+   "tijd": {
+    "vast": "11:30"
+   }
+  },
+  {
+   "id": "zo-t6",
+   "fase": "tijdens",
+   "tekst": "Zet de sla klaar in de koelopzet",
+   "info": "Haal de gesneden sla uit de koelkast en zet een bakje in de koelopzet voor de broodjes kipburger en bal. Gebruik eerst de oudste sla (kijk naar de datum).",
+   "dagen": [
+    "zo"
+   ],
+   "tijd": {
+    "vast": "11:30"
+   }
+  },
+  {
+   "id": "zo-t7",
+   "fase": "tijdens",
+   "tekst": "Laatste ronde frituur, probeer uit te verkopen, alles wat ontdooid is kan niet meer ingevroren worden",
+   "info": "Kijk tegen het einde van de dag wat er nog ontdooid ligt en probeer dat te verkopen, bijvoorbeeld door het aan te bieden aan de bar. Ontdooide snacks mogen niet terug de vriezer in; wat overblijft moet weg.",
+   "dagen": [
+    "zo"
+   ],
+   "tijd": {
+    "min": -60,
+    "ref": "laatsteEinde"
+   }
+  },
+  {
    "id": "a1",
-   "info": "Zet na de laatste bestelling de frituur uit, laat de olie afkoelen en doe de deksel erop. Nooit water in of bij hete olie!",
+   "fase": "afsluiten",
    "tekst": "Frituur uit en afgedekt",
+   "info": "Zet na de laatste bestelling de frituur uit, laat de olie afkoelen en doe de deksel erop. Nooit water in of bij hete olie!",
+   "dagen": [
+    "zo"
+   ],
    "tijd": {
     "min": 0,
     "ref": "laatsteEinde"
@@ -137,66 +260,105 @@
    "naarMaandag": true
   },
   {
+   "id": "za-a11",
    "fase": "afsluiten",
-   "id": "a2",
-   "info": "Maak de werkbladen, het afmaakstation en de snijplanken schoon met sop en daarna droog. Leg de snijplanken terug op hun vaste plek.",
-   "tekst": "Werkbladen, afmaakstation en snijplanken schoongemaakt",
+   "tekst": "Gastronormbakken koelopzet afgedekt met plastic en met datum in de koelkast",
+   "info": "Haal de gastronormbakken uit de koelopzet, dek ze af met plasticfolie, schrijf de datum erop en zet ze in de koelkast. Dan staan ze zondag meteen klaar.",
+   "dagen": [
+    "ma",
+    "di",
+    "wo",
+    "do",
+    "vr",
+    "za"
+   ],
    "naarMaandag": true
   },
   {
-   "fase": "afsluiten",
-   "id": "a3",
-   "info": "Veeg de magnetron van binnen schoon en maak de platen van de tosti-grill schoon als die afgekoeld zijn.",
-   "tekst": "Magnetron en tosti-grill schoon",
-   "naarMaandag": true
-  },
-  {
-   "fase": "afsluiten",
    "id": "a4",
-   "info": "Dek etenswaren die over zijn af, schrijf de datum erop en zet ze in de koelkast. Gooi weg wat over de datum is.",
+   "fase": "afsluiten",
    "tekst": "Resten afgedekt en met datum in de koelkast",
+   "info": "Dek etenswaren die over zijn af, schrijf de datum erop en zet ze in de koelkast. Gooi weg wat over de datum is.",
+   "dagen": [
+    "zo"
+   ],
    "naarMaandag": true
   },
   {
+   "id": "a2",
    "fase": "afsluiten",
-   "id": "a5",
-   "info": "Spoel de tap door en maak de lekbakken schoon. Maak de bar en de spoelbak schoon en laat alles droog achter.",
-   "tekst": "Bar, tap en spoelbak schoon",
+   "tekst": "werkbladen schoongemaakt",
+   "info": "Maak de werkbladen, het afmaakstation en de snijplanken schoon met sop en daarna droog. Leg de snijplanken terug op hun vaste plek.",
    "naarMaandag": true
   },
   {
+   "id": "a3",
    "fase": "afsluiten",
+   "tekst": "Magnetron, Bain marie, koelopzet en tosti-grill schoon",
+   "info": "Laat de bain marie en de tosti-grill eerst afkoelen. Gooi het water uit de bain marie, veeg de magnetron van binnen schoon, maak de koelopzet schoon en maak de platen van de tosti-grill schoon.",
+   "naarMaandag": true
+  },
+  {
    "id": "a6",
+   "fase": "afsluiten",
+   "tekst": "Koelkasten bijgevuld",
    "info": "Vul de koelingen weer aan uit de voorraad, zodat de volgende dienst meteen kan beginnen. Noteer op de bestellijst wat bijna op is.",
-   "tekst": "Koelkasten bijgevuld, bestellijst bijgewerkt",
    "naarMaandag": true
   },
   {
+   "id": "a5",
    "fase": "afsluiten",
+   "tekst": "Bar, tap en spoelbak schoon",
+   "info": "Spoel de tap door en maak de lekbakken schoon. Maak de bar en de spoelbak schoon en laat alles droog achter.",
+   "dagen": [
+    "zo"
+   ],
+   "naarMaandag": true
+  },
+  {
    "id": "a7",
-   "info": "Neem alle tafels af en zet de stoelen omhoog op de tafels, zodat de vloer schoongemaakt kan worden.",
-   "tekst": "Tafels afgenomen, stoelen omhoog",
+   "fase": "afsluiten",
+   "tekst": "Tafels afgenomen, stoelen en krukken netjes teruggezet?",
+   "info": "Neem alle tafels af met sop en zet de stoelen en krukken netjes terug op hun plek.",
    "naarMaandag": true
   },
   {
+   "id": "za-a8",
    "fase": "afsluiten",
-   "id": "a8",
-   "info": "Veeg de vloer van keuken en kantine en dweil daarna met sop. Begin achterin en werk naar de deur toe.",
-   "tekst": "Vloer keuken en kantine geveegd en gedweild",
+   "tekst": "Vloer keuken en kantine geveegd? Ergste vuil weg, voldoende netjes voor de zondag?",
+   "info": "Veeg de vloer van keuken en kantine en haal het ergste vuil weg. Het hoeft niet perfect, maar de zondagploeg moet in een nette kantine kunnen beginnen.",
+   "dagen": [
+    "ma",
+    "di",
+    "wo",
+    "do",
+    "vr",
+    "za"
+   ],
    "naarMaandag": true
   },
   {
+   "id": "zo-a8",
    "fase": "afsluiten",
+   "tekst": "Vloer keuken en kantine geveegd? Ergste vuil weg",
+   "info": "Veeg de vloer van keuken en kantine en haal het ergste vuil weg. Op maandag maakt de onderhoudsploeg grondig schoon.",
+   "dagen": [
+    "zo"
+   ],
+   "naarMaandag": true
+  },
+  {
    "id": "a9",
+   "fase": "afsluiten",
+   "tekst": "Afval naar de container",
    "info": "Breng het afval naar de container en het glas naar de glasbak. Doe nieuwe zakken in de afvalbakken.",
-   "tekst": "Afval en glas naar de container",
    "naarMaandag": true
   },
   {
-   "fase": "afsluiten",
    "id": "a10",
-   "info": "Zet de muziek uit, sluit de kassa af volgens de instructie, doe alle lichten uit, zet het alarm aan en controleer of alle deuren en ramen op slot zijn.",
-   "tekst": "Muziek uit, kassa afgesloten, lichten uit, deuren op slot",
+   "fase": "afsluiten",
+   "tekst": "Muziek uit, kassa lade opgeborgen, lichten uit, deuren op slot",
+   "info": "Zet de muziek en de tv's uit, berg de kassalade op volgens de instructie, doe alle lichten uit, zet het alarm aan en controleer of alle deuren en ramen op slot zijn.",
    "naarMaandag": true
   }
  ],
