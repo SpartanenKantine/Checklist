@@ -55,8 +55,8 @@
   {
    "id": "s3",
    "fase": "start",
-   "tekst": "Zet … potten koffie en … thermoskannen theewater",
-   "info": "Ter indicatie (verkoop vorige seizoenen): op een zaterdag gaan er ongeveer 200 kopjes koffie/thee over de bar (rustig 150, druk 240), op zondag met een thuiswedstrijd van het 1e ongeveer 80 en anders ongeveer 40. Ongeveer 3 op de 4 is koffie. Zet liever vaker verse koffie dan veel tegelijk: koffie die lang staat wordt weggegooid."
+   "tekst": "Zet {koffieStart} koffie en {theeStart} theewater",
+   "info": "Verwachting voor vandaag ({uitleg}). Begin met {koffieStart} koffie en {theeStart} theewater en zet daarna liever vaker vers dan veel tegelijk: koffie die lang staat wordt weggegooid. Ongeveer 3 op de 4 kopjes is koffie."
   },
   {
    "id": "s4",
@@ -67,8 +67,8 @@
   {
    "id": "za-s5",
    "fase": "start",
-   "tekst": "Plaats de gastronormbakken met ham/kaas/kipfilet in de koelopzet, ligt het casinobrood .. stuks, de bolletjes … stuks en puntjes … stuks klaar?",
-   "info": "Ter indicatie: op een zaterdag worden ongeveer 30 tosti's verkocht (druk tot 45). Uit een casinobrood haal je 20 sneetjes, dus 10 tosti's: leg 3 tot 5 broden klaar. Op zaterdag gaan er maar een paar broodjes over de bar, een handvol bolletjes is genoeg.",
+   "tekst": "Plaats de gastronormbakken met ham/kaas/kipfilet in de koelopzet, ligt het casinobrood {casino} stuks, de bolletjes {bolletjes} stuks en puntjes {puntjes} stuks klaar?",
+   "info": "Verwachting voor vandaag ({uitleg}). Voor ongeveer {tosti} tosti's heb je {casino} casinobroden nodig (20 sneetjes per brood, 2 per tosti). Puntjes zijn voor de hotdogs; daar is nog weinig verkoophistorie van, dus kijk tijdens de dienst of er bij moet.",
    "dagen": [
     "ma",
     "di",
@@ -82,7 +82,7 @@
    "id": "zo-s5",
    "fase": "start",
    "tekst": "Plaats de gastronormbakken met ham/kaas/kipfilet in de koelopzet, ligt het casinobrood, de bolletjes en puntjes klaar?",
-   "info": "Ter indicatie op zondag: met een thuiswedstrijd van het 1e ongeveer 30 tosti's en 75 tot 100 broodjes, bij een uitwedstrijd ongeveer 20 tosti's en 50 tot 70 broodjes. Uit een casinobrood haal je 10 tosti's; bolletjes zitten per 20 in een zak.",
+   "info": "Verwachting voor vandaag ({uitleg}). Leg ongeveer {casino} casinobroden, {bolletjes} bolletjes en {puntjes} puntjes klaar (20 sneetjes per brood, 2 per tosti; bolletjes zitten per 20 in een zak).",
    "dagen": [
     "zo"
    ]
@@ -159,8 +159,8 @@
   {
    "id": "v2",
    "fase": "voor",
-   "tekst": "Staan er ... Potten koffie … thermoskannen theewater klaar?",
-   "info": "Rond de rust en na de wedstrijden is het het drukst aan de bar. Zorg dat er dan verse koffie en heet theewater klaarstaat, zodat niemand hoeft te wachten."
+   "tekst": "Staan er {koffieRust} koffie en {theeRust} theewater klaar?",
+   "info": "Rond de rust en na de wedstrijden is het het drukst aan de bar. Zorg dat er dan {koffieRust} verse koffie en {theeRust} heet theewater klaarstaan, zodat niemand hoeft te wachten. Verwachting voor vandaag: {uitleg}."
   },
   {
    "id": "v3",
@@ -171,8 +171,8 @@
   {
    "id": "za-v4",
    "fase": "voor",
-   "tekst": "Haal 1 zak Patat en … frikandellen …. Kroketten en … kipburgers uit de vriezer en leg ze in de diepe 2/3 gastronormbakken",
-   "info": "Dit is voor de zondag. Ter indicatie (verkoop vorige seizoenen) op een zondag met een thuiswedstrijd van het 1e: ongeveer 25 tot 35 porties patat, 50 kipburgers, 15 tot 20 broodjes kroket en 10 tot 15 broodjes frikandel. Bij een uitwedstrijd ongeveer de helft. Leg ze in de diepe 2/3 gastronormbakken, dek ze af en zet ze in de koelkast om te ontdooien.",
+   "tekst": "Haal 1 zak Patat en {frikandellen} frikandellen, {kroketten} kroketten en {kipburgers} kipburgers uit de vriezer en leg ze in de diepe 2/3 gastronormbakken",
+   "info": "Dit is voor {morgen}. De aantallen zijn berekend uit de verkoop van vorige seizoenen (broodjes en losse snacks samen); verwacht ongeveer {patat} porties patat. Leg ze in de diepe 2/3 gastronormbakken, dek ze af en zet ze in de koelkast om te ontdooien. Ontdooid mag niet terug de vriezer in, dus haal niet meer dan nodig.",
    "dagen": [
     "ma",
     "di",
@@ -180,7 +180,9 @@
     "do",
     "vr",
     "za"
-   ]
+   ],
+   "alsGeenMorgen": "Morgen geen thuiswedstrijden: geen patat en snacks uit de vriezer halen",
+   "infoGeenMorgen": "Er staan morgen geen thuiswedstrijden op het sportpark. Haal dus niets uit de vriezer: ontdooide snacks mogen niet terug de vriezer in."
   },
   {
    "id": "t2",
@@ -396,5 +398,38 @@
     "info": "Noteer wat er kapot is of niet goed werkt (lampen, kranen, deuren) en geef het door aan het bestuur."
    }
   ]
+ },
+ "verwachting": {
+  "uitleg": "Verwachte drukte voor de {plaatshouders} in de checklist. Bron: Twelve-verkoop sep 2024 - dec 2026 (zie project 'verkoop-per-weekenddag'). Zaterdag/doordeweeks: per wedstrijd op het sportpark. Zondag: vaste basis, plus extra als het selectieteam thuis speelt. Pas de getallen hier aan als de praktijk anders blijkt. Een zondag met minder dan 3 wedstrijden (zonder het selectieteam) telt naar verhouding minder, minimaal 40%.",
+  "selectieTeam": "Spartanen 1",
+  "koffiePerWedstrijd": 22,
+  "koffieZondag": 40,
+  "koffieSelectieThuis": 45,
+  "aandeelKoffie": 0.75,
+  "koppenPerPot": 12,
+  "koppenPerThermoskan": 14,
+  "aandeelStart": 0.15,
+  "aandeelRust": 0.2,
+  "tostiPerWedstrijd": 3.5,
+  "tostiMin": 10,
+  "tostiZondag": 20,
+  "tostiSelectieThuis": 12,
+  "sneetjesPerBrood": 20,
+  "broodjesZaterdag": 5,
+  "broodjesZondag": 42,
+  "broodjesSelectieThuis": 40,
+  "hotdogsZaterdag": 5,
+  "hotdogsZondag": 8,
+  "hotdogsSelectieThuis": 7,
+  "patatZondag": 12,
+  "patatSelectieThuis": 13,
+  "kipburgersZondag": 20,
+  "kipburgersSelectieThuis": 19,
+  "kroketZondag": 11,
+  "kroketSelectieThuis": 6,
+  "frikandelZondag": 9,
+  "frikandelSelectieThuis": 3,
+  "zondagNormaalAantal": 3,
+  "zondagMinFactor": 0.4
  }
 }
