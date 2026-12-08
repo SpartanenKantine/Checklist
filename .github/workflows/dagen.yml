@@ -107,6 +107,27 @@ jobs:
           except Exception as e:
               print("waarschuwing handbal:", e)
 
+          # ---------- aanvulling: kleedkamers uit Sportlink die spartanen.nl (nog) niet toont ----------
+          # data/kleedkamers-extra.json: {"aanvullingen":[{"datum":"YYYY-MM-DD","aanvang":"HH:MM","thuis":"SV Spartanen O9-1","kkThuis":"5","kkUit":"4"}]}
+          # Wordt alleen gebruikt als spartanen.nl bij die wedstrijd geen kamer heeft.
+          def tkey(n):
+              n = re.sub(r'\s*\((g|d|h)\)|#', '', n.lower()).replace('sv spartanen', 'spartanen')
+              n = re.sub(r'\bjo(\d)', r'o\1', n)
+              return re.sub(r'[^a-z0-9]', '', n)
+          try:
+              extra = json.load(open("data/kleedkamers-extra.json", encoding="utf-8")).get("aanvullingen", [])
+          except Exception as e:
+              extra = []; print("geen kleedkamers-extra.json:", e)
+          ex = {(x.get("datum"), x.get("aanvang"), tkey(x.get("thuis", ""))): x for x in extra}
+          na = 0
+          for i, w in enumerate(wedstrijden):
+              x = ex.get((w[0], w[1], tkey(w[2])))
+              if not x: continue
+              kkt = w[6] or x.get("kkThuis", ""); kku = w[7] or x.get("kkUit", "")
+              if (kkt, kku) != (w[6], w[7]):
+                  wedstrijden[i] = w[:6] + (kkt, kku); na += 1
+          print("kleedkamers aangevuld uit kleedkamers-extra.json:", na)
+
           # ---------- per dag uitrekenen ----------
           T = lambda d, t: dt.datetime.fromisoformat(f"{d} {t}")
           days = {}
