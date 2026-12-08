@@ -1,0 +1,13 @@
+{
+ "toelichting": "Kleedkamers uit de Sportlink-kleedkamerplanner die spartanen.nl (nog) niet toont. De bordupdate gebruikt deze alleen als spartanen.nl bij die wedstrijd geen kamer heeft.",
+ "aanvullingen": [
+  {
+   "datum": "2026-12-12",
+   "aanvang": "10:00",
+   "thuis": "SV Spartanen O9-1",
+   "uit": "SV Spartanen O9-2",
+   "kkThuis": "5",
+   "kkUit": "4"
+  }
+ ]
+}
